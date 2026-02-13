@@ -1,0 +1,12 @@
+# .gitignore
+.env
+__pycache__/
+*.pyc
+logs/
+call_data/
+data/
+*.egg-info/
+dist/
+build/
+node_modules/
+frontend_build/
